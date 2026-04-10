@@ -1,0 +1,18 @@
+[
+  {
+    "id": "venantpharmacy.app",
+    "description": "Venant Pharmacy",
+    "order": 7,
+    "extensions": [
+      {
+        "id": "venantpharmacy.homepageLink",
+        "extensionPointId": "org.openmrs.referenceapplication.homepageLink",
+        "type": "link",
+        "label": "Venant Pharmacy",
+        "url": "venantpharmacy/pharmacyHome.page",
+        "icon": "icon-medkit",
+        "order": 6
+      }
+    ]
+  }
+]

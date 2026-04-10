@@ -15,16 +15,12 @@
     <packaging>jar</packaging>
     <name>Venantpharmacy API</name>
 
-   <dependencies>
-    <dependency>
-        <groupId>org.openmrs.api</groupId>
-        <artifactId>openmrs-api</artifactId>
-        <version>${openMRSVersion}</version>
-        <scope>provided</scope>
-    </dependency>
-    
-	
-</dependencies>
-
-    
+    <dependencies>
+        <dependency>
+            <groupId>org.openmrs.api</groupId>
+            <artifactId>openmrs-api</artifactId>
+            <version>${openMRSVersion}</version>
+            <scope>provided</scope>
+        </dependency>
+    </dependencies>
 </project>
