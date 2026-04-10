@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module configVersion="1.2">
+    <id>venantpharmacy</id>
+    <name>Venant Pharmacy Module</name>
+    <version>1.0.0-SNAPSHOT</version>
+    <package>org.openmrs.module.venantpharmacy</package>
+    <author>Venant</author>
+    <description>Venant Pharmacy Management Module</description>
+
+    <activator>org.openmrs.module.venantpharmacy.VenantpharmacyActivator</activator>
+    
+    <require_version>2.6.0</require_version>
+    
+    <aware_of_modules>
+        <aware_of_module>org.openmrs.module.legacyui</aware_of_module>
+    </aware_of_modules>
+    
+    <!-- Services -->
+    <service>
+        <service>org.openmrs.module.venantpharmacy.api.MedicamentService</service>
+        <implementation>org.openmrs.module.venantpharmacy.api.impl.MedicamentServiceImpl</implementation>
+    </service>
+    
+    <!-- Mapping of data model -->
+    <mappingFiles>
+        <mappingFile>Venantpharmacy.hbm.xml</mappingFile>
+    </mappingFiles>
+</module>

@@ -1,0 +1,30 @@
+# Compiled files
+*.class
+*.jar
+*.omod
+target/
+api/target/
+omod/target/
+
+# IDE files
+.idea/
+*.iml
+.settings/
+.project
+.classpath
+.vscode/
+
+# Maven
+.mvn/
+mvnw
+mvnw.cmd
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Local configuration
+*.properties.local

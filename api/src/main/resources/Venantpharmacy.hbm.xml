@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC
+    "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+    "http://www.hibernate.org/dtd/hibernate-mapping-3.0.dtd">
+
+<hibernate-mapping package="org.openmrs.module.venantpharmacy.model">
+    
+    <class name="Medicament" table="venantpharmacy_medicament">
+        <id name="id" type="int" column="medicament_id">
+            <generator class="native"/>
+        </id>
+        
+        <property name="uuid" type="string" column="uuid" length="38" not-null="true"/>
+        <property name="name" type="string" column="name" length="255" not-null="true"/>
+        <property name="code" type="string" column="code" length="100"/>
+        <property name="category" type="string" column="category" length="100" not-null="true"/>
+        <property name="price" type="big_decimal" column="price"/>
+        <property name="quantity" type="int" column="quantity"/>
+        <property name="hideItem" type="boolean" column="hide_item"/>
+        <property name="retired" type="boolean" column="retired"/>
+        <property name="dateCreated" type="timestamp" column="date_created"/>
+        <property name="creator" type="int" column="creator"/>
+        <property name="dateChanged" type="timestamp" column="date_changed"/>
+        <property name="changedBy" type="int" column="changed_by"/>
+    </class>
+    
+</hibernate-mapping>
